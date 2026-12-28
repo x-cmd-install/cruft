@@ -14,15 +14,15 @@ x install cruft
 
 ## Code insight
 
-Total: **2,383** lines of code across **31** files in the top 5 languages.
+Total: **3,121** lines of code across **35** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 2,286 | 159 | 470 | 24 |
-| Toml | 56 | 0 | 7 | 1 |
+| Python | 3,008 | 174 | 543 | 26 |
+| Toml | 60 | 2 | 8 | 1 |
 | Sh | 23 | 6 | 8 | 4 |
 | Dockerfile | 15 | 2 | 11 | 1 |
-| Json | 3 | 0 | 0 | 1 |
+| Json | 15 | 0 | 0 | 3 |
 
 ## Source
 
@@ -32,27 +32,27 @@ Total: **2,383** lines of code across **31** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `2.16.0` (2024-12-25)
-- **Last commit**: 2024-12-25
+- **Latest**: `2.17.0` (2026-12-27)
+- **Last commit**: 2026-12-27
 
 ## Popularity
 
-- **Stars**: 1,593 · **Forks**: 101 · **Open issues**: 195 · **Contributors**: 44
+- **Stars**: 1,594 · **Forks**: 101 · **Open issues**: 195 · **Contributors**: 52
 
 ## Totals (cumulative)
 
-- **Releases**: 22 · **Merged PRs**: 87 · **Open PRs**: 18 · **Closed issues**: 116 · **Open issues**: 79 · **Commits**: 218
+- **Releases**: 23 · **Merged PRs**: 89 · **Open PRs**: 0 · **Closed issues**: 195 · **Open issues**: 0 · **Commits**: 220
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-27 | 0 | 0 | 1 | 0 | 1 | 0 |
-| 90d | 2026-09-27 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last180d | 2026-06-29 | 0 | 0 | 5 | 0 | 1 | 0 |
-| 360d | 2025-12-31 | 0 | 0 | 5 | 0 | 4 | 0 |
-| last720d | 2025-01-05 | 0 | 0 | 7 | 1 | 8 | 0 |
+| 30d | 2026-11-28 | 1 | 2 | 0 | 0 | 0 | 2 |
+| last60d | 2026-10-29 | 1 | 2 | 0 | 1 | 0 | 2 |
+| 90d | 2026-09-29 | 1 | 2 | 0 | 1 | 0 | 2 |
+| last180d | 2026-07-01 | 1 | 2 | 0 | 1 | 0 | 2 |
+| 360d | 2026-01-02 | 1 | 2 | 0 | 4 | 0 | 2 |
+| last720d | 2025-01-07 | 1 | 2 | 0 | 9 | 0 | 2 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for cruft lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:41:17Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:19:22Z._
