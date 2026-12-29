@@ -43,11 +43,11 @@
   "body": "## Cruft 2.17.0\n\n- `cruft check` and `cruft update` now honor the checkout saved in `.cruft.json`. **If you created a project from a tag or commit, use `cruft update -c main` (or your template's branch) to resume tracking a branch.** Diff still compares against the recorded commit by default.\n- Preview the incoming patch with `cruft update --dry-run`. Use `cruft check -q` in CI and `cruft link --skip PATH` to record exclusions.\n- Review new and changed template questions, list incoming commits with `cruft update --show-changes` and open the configured Git viewer with `cruft diff --difftool`.\n- Use `cruft diff --include-deleted-files`, `--include-new-files` and `--path PATH` to control comparisons.\n- Create and link support nested template selection and Cookiecutter abbreviations. Rendering supports custom Jinja delimiters, pre-prompt hooks and additional context metadata.\n- Use `--no-accept-hooks` to disable hooks. Create, link and applied updates save the choice. Templates can still load Python extensions, so use trusted sources only.\n- Updates preserve private values by default. Use `--refresh-private-variables` to recompute them. Cookiecutter directives and local extensions are refreshed between revisions.\n- Improved Git three-way merges, ignored generated Git metadata, and corrected patch prefixes, Unicode handling and the interactive update prompt on recent Typer versions.\n- Raised minimum versions to Cookiecutter 2.6, GitPython 3.1.50 and Typer 0.12.5. Repository errors redact credentials in HTTP URLs.\n\nIntegrated contributions from #165, #257, #302, #314, #315, #330, #331, #335, #336, #344, #345, #346, #348 and #349.\n",
   "reactions": {
     "url": "https://api.github.com/repos/cruft/cruft/releases/499075318/reactions",
-    "total_count": 1,
+    "total_count": 2,
     "+1": 0,
     "-1": 0,
     "laugh": 0,
-    "hooray": 1,
+    "hooray": 2,
     "confused": 0,
     "heart": 0,
     "rocket": 0,
