@@ -1,19 +1,38 @@
-- repo: scoop
-  subrepo: extras
-  binname: cruft
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: cruft
+  binnames:
+    - cruft
+    - cruft-common
   visiblename: cruft
-  version: 2.16.0
+  version: 0.9.39
   origversion: null
-  status: newest
-  licenses:
-    - MIT
+  status: outdated
+  maintainers:
+    - alexandre.detiste@gmail.com
+  categories:
+    - admin
+- repo: ubuntu_22_04
+  subrepo: jammy/universe
+  srcname: cruft
+  binnames:
+    - cruft
+    - cruft-common
+  visiblename: cruft
+  version: 0.9.40
+  origversion: null
+  status: outdated
+  maintainers:
+    - alexandre.detiste@gmail.com
+  categories:
+    - universe/admin
 - repo: aur
   srcname: cruft
   binname: cruft
   visiblename: cruft
   version: 2.16.0
   origversion: 2.16.0-1
-  status: newest
+  status: outdated
   summary: Maintain all the necessary boilerplate for packaging and building projects separate from the code you intentionally write. Fully compatible with existing Cookiecutter templates
   maintainers:
     - notizblock@aur
@@ -33,24 +52,10 @@
     - alexandre.detiste@gmail.com
   categories:
     - admin
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: cruft
-  binnames:
-    - cruft
-    - cruft-common
-  visiblename: cruft
-  version: 0.9.39
-  origversion: null
-  status: outdated
-  maintainers:
-    - alexandre.detiste@gmail.com
-  categories:
-    - admin
 - repo: homebrew
   srcname: cruft
   visiblename: cruft
-  version: 2.16.0
+  version: 2.17.0
   origversion: null
   status: newest
   summary: Utility that creates projects from templates and maintains the cruft afterwards
@@ -66,7 +71,7 @@
   visiblename: cruft
   version: 2.16.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Allows you to maintain all the necessary boilerplate for building projects
   maintainers:
     - nixpkgs@perchun.it
@@ -77,7 +82,7 @@
   visiblename: cruft
   version: 2.16.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Allows you to maintain all the necessary boilerplate for building projects
   maintainers:
     - nixpkgs@perchun.it
@@ -88,7 +93,7 @@
   visiblename: cruft
   version: 2.16.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Allows you to maintain all the necessary boilerplate for building projects
   maintainers:
     - nixpkgs@perchun.it
@@ -99,7 +104,7 @@
   visiblename: cruft
   version: 2.16.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Allows you to maintain all the necessary boilerplate for building projects
   maintainers:
     - nixpkgs@perchun.it
@@ -110,7 +115,7 @@
   visiblename: cruft
   version: 2.16.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Allows you to maintain all the necessary boilerplate for building projects
   maintainers:
     - nixpkgs@perchun.it
@@ -186,6 +191,15 @@
     - alexandre.detiste@gmail.com
   categories:
     - admin
+- repo: scoop
+  subrepo: extras
+  binname: cruft
+  visiblename: cruft
+  version: 2.17.0
+  origversion: null
+  status: newest
+  licenses:
+    - MIT
 - repo: ubuntu_14_04
   subrepo: trusty/universe
   srcname: cruft
@@ -242,17 +256,15 @@
     - alexandre.detiste@gmail.com
   categories:
     - universe/admin
-- repo: ubuntu_22_04
-  subrepo: jammy/universe
+- repo: vaur
   srcname: cruft
-  binnames:
-    - cruft
-    - cruft-common
+  binname: cruft
   visiblename: cruft
-  version: 0.9.40
-  origversion: null
+  version: 2.16.0
+  origversion: 2.16.0-1
   status: outdated
+  summary: Maintain all the necessary boilerplate for packaging and building projects separate from the code you intentionally write. Fully compatible with existing Cookiecutter templates
   maintainers:
-    - alexandre.detiste@gmail.com
-  categories:
-    - universe/admin
+    - notizblock@aur
+  licenses:
+    - MIT
